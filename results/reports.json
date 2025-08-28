@@ -1,0 +1,57 @@
+{
+  "trace": {
+    "startedAt": "2025-08-28T06:25:24.943Z",
+    "endedAt": "2025-08-28T06:25:24.944Z",
+    "durationSeconds": 0.001
+  },
+  "metrics": {
+    "http_req_duration": {
+      "thresholds": {
+        "p(95)<500": {
+          "ok": false
+        }
+      },
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 34945.94309999999,
+        "avg": 11640.972128501571,
+        "min": 50.7222,
+        "med": 11948.1834,
+        "max": 43850.6778,
+        "p(90)": 26954.53088
+      }
+    },
+    "http_req_failed": {
+      "values": {
+        "rate": 0.5323554788610871,
+        "passes": 1851,
+        "fails": 1626
+      },
+      "thresholds": {
+        "rate<0.01": {
+          "ok": false
+        }
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "min": 8,
+        "max": 1000,
+        "value": 494
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "rate": 33.10645348411031,
+        "count": 3477
+      }
+    }
+  }
+}

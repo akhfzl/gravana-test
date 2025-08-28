@@ -1,0 +1,9 @@
+FROM grafana/k6:latest
+
+WORKDIR /k6-test
+COPY ./scripts /k6-test/scripts
+COPY ./config /k6-test/config
+COPY ./results /k6-test/results 
+COPY ./lib /k6-test/lib 
+
+CMD ["run", "scripts/stress-test.js"]
